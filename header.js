@@ -1,0 +1,1 @@
+fetch('../index.html').then(r=>r.text()).then(markup=>{const doc=new DOMParser().parseFromString(markup,'text/html');const header=doc.querySelector('#site-header');const target=document.querySelector('#site-header');if(header&&target)target.replaceWith(header.cloneNode(true));}).catch(()=>{});
